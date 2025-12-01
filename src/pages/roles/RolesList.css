@@ -1,0 +1,410 @@
+.roles-container {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 20px
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    color: #fff
+}
+
+.spinner-large {
+    width: 60px;
+    height: 60px;
+    border: 5px solid rgba(255, 255, 255, .3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin .8s linear infinite;
+    margin-bottom: 20px
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+.roles-header {
+    background: #fff;
+    padding: 20px 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: center;
+    gap: 20px
+}
+
+.btn-back {
+    padding: 10px 20px;
+    background: #e2e8f0;
+    color: #2d3748;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .3s
+}
+
+.btn-back:hover {
+    background: #cbd5e0;
+    transform: translateX(-4px)
+}
+
+.header-title {
+    flex: 1
+}
+
+.header-title h1 {
+    margin: 0 0 4px 0;
+    color: #2d3748;
+    font-size: 28px;
+    font-weight: 800
+}
+
+.header-title p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px
+}
+
+.error-alert {
+    background: #fed7d7;
+    border: 2px solid #fc8181;
+    color: #c53030;
+    padding: 16px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+    font-weight: 600
+}
+
+.roles-info-banner {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+    margin-bottom: 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    border-left: 4px solid #667eea
+}
+
+.banner-icon {
+    font-size: 32px;
+    flex-shrink: 0
+}
+
+.banner-content {
+    flex: 1
+}
+
+.banner-content strong {
+    display: block;
+    color: #2d3748;
+    font-size: 16px;
+    margin-bottom: 4px
+}
+
+.banner-content p {
+    margin: 0;
+    color: #718096;
+    font-size: 14px
+}
+
+.roles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 24px
+}
+
+.rol-card {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+    transition: all .3s;
+    border: 3px solid transparent
+}
+
+.rol-card:hover {
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .2);
+    transform: translateY(-6px)
+}
+
+.rol-card-header {
+    padding: 24px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    position: relative;
+    color: #fff
+}
+
+.rol-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, .2);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    flex-shrink: 0;
+    backdrop-filter: blur(10px)
+}
+
+.rol-header-info {
+    flex: 1
+}
+
+.rol-header-info h3 {
+    margin: 0 0 4px 0;
+    font-size: 22px;
+    font-weight: 800;
+    text-transform: capitalize
+}
+
+.rol-header-info p {
+    margin: 0;
+    font-size: 13px;
+    opacity: .9
+}
+
+.system-badge {
+    padding: 6px 12px;
+    background: rgba(255, 255, 255, .3);
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    backdrop-filter: blur(10px)
+}
+
+.rol-card-body {
+    padding: 24px
+}
+
+.rol-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 24px
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+    background: #f7fafc;
+    border-radius: 10px;
+    border-left: 4px solid #667eea
+}
+
+.stat-icon {
+    font-size: 28px
+}
+
+.stat-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px
+}
+
+.stat-label {
+    font-size: 11px;
+    color: #718096;
+    text-transform: uppercase;
+    letter-spacing: .5px;
+    font-weight: 600
+}
+
+.stat-value {
+    font-size: 24px;
+    font-weight: 900;
+    color: #2d3748
+}
+
+.permisos-summary,
+.permisos-detail {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0
+}
+
+.permisos-summary:last-child,
+.permisos-detail:last-child {
+    border-bottom: none
+}
+
+.permisos-summary h4,
+.permisos-detail h4 {
+    margin: 0 0 12px 0;
+    color: #2d3748;
+    font-size: 14px;
+    font-weight: 700
+}
+
+.modulos-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px
+}
+
+.modulo-tag {
+    padding: 6px 12px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: capitalize
+}
+
+.permiso-module {
+    margin-bottom: 12px
+}
+
+.permiso-module strong {
+    display: block;
+    color: #2d3748;
+    font-size: 13px;
+    margin-bottom: 8px;
+    text-transform: capitalize
+}
+
+.permiso-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px
+}
+
+.permiso-badge {
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize
+}
+
+.permiso-badge.activo {
+    background: #c6f6d5;
+    color: #22543d
+}
+
+.permiso-badge.inactivo {
+    background: #fed7d7;
+    color: #c53030;
+    opacity: .5
+}
+
+.rol-card-actions {
+    padding: 0 24px 24px 24px
+}
+
+.btn-ver-detalle {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .3s;
+    box-shadow: 0 4px 12px rgba(102, 126, 234, .3)
+}
+
+.btn-ver-detalle:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(102, 126, 234, .4)
+}
+
+.btn-nuevo-rol {
+    padding: 12px 24px;
+    background: linear-gradient(135deg, #48bb78 0%, #38a169 100%);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .3s;
+    box-shadow: 0 4px 12px rgba(72, 187, 120, .3)
+}
+
+.btn-nuevo-rol:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(72, 187, 120, .4)
+}
+
+.btn-editar-rol,
+.btn-eliminar-rol {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all .3s;
+    font-size: 14px
+}
+
+.btn-editar-rol {
+    background: #bee3f8;
+    color: #2c5282
+}
+
+.btn-editar-rol:hover {
+    background: #90cdf4;
+    transform: translateY(-2px)
+}
+
+.btn-eliminar-rol {
+    background: #fed7d7;
+    color: #c53030
+}
+
+.btn-eliminar-rol:hover {
+    background: #fc8181;
+    color: #fff;
+    transform: translateY(-2px)
+}
+
+.rol-card-actions {
+    padding: 0 24px 24px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+@media (max-width:1024px) {
+    .roles-header {
+        flex-direction: column;
+        align-items: flex-start
+    }
+
+    .btn-back {
+        width: 100%
+    }
+
+    .roles-grid {
+        grid-template-columns: 1fr
+    }
+}
+
+@media (max-width:768px) {
+    .rol-stats {
+        grid-template-columns: 1fr
+    }
+}
